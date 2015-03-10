@@ -13,13 +13,9 @@ Install Symfony2:
 Update Symfony Composer:
 
 `    [...]
-
     "require" : {
-
         [...]
-
         "company/demobundle" : "dev-master"
-
     },
 
     "repositories" : [{
