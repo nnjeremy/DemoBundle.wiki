@@ -13,14 +13,23 @@ php composer.phar create-project symfony/framework-standard-edition Symfony/
 Update Symfony Composer:
 
 `    [...]
+
     "require" : {
+
         [...]
+
         "company/demobundle" : "dev-master"
+
     },
+
     "repositories" : [{
+
         "type" : "vcs",
+
         "url" : "https://github.com/nnjeremy/DemoBundle.git"
+
     }],
+
     [...]`
 
 Update Symfony:
